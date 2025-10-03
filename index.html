@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Recs by Ali</title>
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;700&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header> 
+        <h1>Libros y pelis que viven en mi mente rent free</h1>
+        <p>mi top 3 pq si pusiera todos me tardaría 20 siglos</p>
+    </header>
+
+    <main class="container">
+
+        <section aria-labelledby="libritos">
+            <div class="section-title">
+                <h2 id="libritos">Libros</h2>
+                <small>Again en mi reader era</small>
+            </div>
+            <div class="grid">
+                <article class="card">
+                    <img src="fotitos/starless_sea.jpg" alt="Portada de The Starless Sea">
+                    <h3>The Starless Sea</h3>
+                    <div class="meta">Erin Morgenstern · Ficción especulativa?</div>
+                    <div class="review">I love it, probablemente muy confusa este libro es tan aesthetic JAJAJ me encanta, la trama si está medio difícil de cachar pero es muy hermoso</div>
+                    <div class="rating">Puntaje: 11 out of 10</div>
+                    <a class="btn" href="https://www.google.com.bo/books/edition/The_Starless_Sea/2Cl3DwAAQBAJ?hl=en&gbpv=1&pg=PT8&printsec=frontcover" target="_blank" rel="noopener noreferrer">small fragment here</a>
+                </article>
+                <article class="card">
+                    <img src="fotitos/night_circus.jpg" alt="Portada de The Night Circus">
+                    <h3>The Night Circus</h3>
+                    <div class="meta">Erin Morgenstern · Romance/fantasía?</div>
+                    <div class="review">Mi primer libro de Erin Morgenstern, es muy lindo, realmente te transporta al circo, wheres el marco de mi celia? pipipi aun no supero el final</div>
+                    <div class="rating">Puntaje: 100000 out of 10</div>
+                    <a class="btn" href="https://www.google.com.bo/books/edition/The_Night_Circus/Gd6pDAAAQBAJ?hl=en&gbpv=1&pg=PA2&printsec=frontcover" target="_blank" rel="noopener noreferrer">small fragment here</a>
+                </article>
+                <article class="card">
+                    <img src="fotitos/caraval.jpg" alt="Portada de Caraval">
+                    <h3>Caraval</h3>
+                    <div class="meta">Stephanie Garber · Fantasía y para mi terror</div>
+                    <div class="review">Vive rent free por las razones incorrectas, nunca había renegado tanto, Donatella te odio no mereces la hermana que tienes JAJAJS como hermana mayor 100% identificada con mi pobre Scarlett</div>
+                    <div class="rating">Puntaje: 4 out of 10</div>
+                    <a class="btn" href="https://www.google.com.bo/books/edition/Caraval/2ywKDAAAQBAJ?hl=en&gbpv=1&pg=PA4&printsec=frontcover" target="_blank" rel="noopener noreferrer">small fragment here</a>
+                </article>
+            </div>
+        </section>
+
+        
+        <section aria-labelledby="peliculitas">
+            <div class="section-title">
+                <h2 id="peliculitas">Películas</h2>
+                <small>peli que veo, peli que probablemente me gusta</small>
+            </div>
+            <div class="grid">
+                <article class="card">
+                    <img src="fotitos/conjuring.jpg" alt="Poster de El Conjuro: Last Rites">
+                    <h3>El Conjuro: Last Rites</h3>
+                    <div class="meta">Michael Chaves · 2025</div>
+                    <div class="review">Amo las pelis de terror, uno de mis universos favoritos es El Conjuro, no da miedo pero es muy linda, buen cierre al universo tqm Vera Farmiga y Patrick Wilson, also *alerta de spoiler* el final de la boda con tantos cameos pipipi aun estoy llorando</div>
+                    <div class="rating">Puntaje: 10 out of 10</div>
+                    <a class="btn" href="https://share.google/dP6BJuANCooMYgA2r" target="_blank" rel="noopener noreferrer">trailer here</a>
+                </article>
+                <article class="card">
+                    <img src="fotitos/coraline.jpg" alt="Poster de Coraline">
+                    <h3>Coraline y la puerta secreta</h3>
+                    <div class="meta">Henry Selick · 2009</div>
+                    <div class="review">Me la sé de memoria, Coraline te adoro, de mis favoritas desde hace más de una década, muy linda *flexea sus llaveros de Coraline y la otra madre*</div>
+                    <div class="rating">Puntaje: 10000 out of 10</div>
+                    <a class="btn" href="https://share.google/RGUTZwhmX8K56cReX" target="_blank" rel="noopener noreferrer">trailer here</a>
+                </article>
+                <article class="card">
+                    <img src="fotitos/hamilton.jpg" alt="Poster de Hamilton">
+                    <h3>Hamilton</h3>
+                    <div class="meta">Lin Manuel Miranda? · 2015?</div>
+                    <div class="review">No sé si cuenta como peli pero igual, que buen musical, Eliza my love</div>
+                    <div class="rating">Puntaje: 10 out of 10</div>
+                    <a class="btn" href="https://share.google/UaKeWQgIyiebgSUr9" target="_blank" rel="noopener noreferrer">trailer here</a>
+                </article>
+            </div>
+        </section>
+        <section>
+             <h2>Mis notas (PouchDB)</h2>
+            <textarea id="noteInput" rows="3" placeholder="Dejame una nota..."></textarea><br>
+            <button id="addNoteBtn">Agregar nota</button>
+            <button id="clearNotesBtn">Borrar notas</button>
+            <div id="notesList"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Made by Ali — Recs by Ali</p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/pouchdb@7.3.0/dist/pouchdb.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

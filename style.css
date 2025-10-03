@@ -1,0 +1,157 @@
+body {
+    font-family: 'Quicksand', sans-serif;
+    background-color: #f7f59c;
+    color: #444;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+header {
+    background-color: #caf5ca;
+    padding: 20px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 3.5em;
+    color: #c58fe4cb;
+}
+
+section {
+    margin: 40px auto;
+    max-width: 900px;
+}
+
+section + section {
+    margin-top: 28px;
+}
+
+h2 {
+    color: #66af87;
+    font-size: 2em;
+    margin-bottom: 10px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    padding: 0 20px;
+}
+
+.card {
+    background: #f7c7ddf1;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    padding: 10px;
+}
+
+.card img {
+    width: 100%;
+    height: auto;
+    object-fit: cover; 
+    border-radius: 10px;
+}
+
+.card h3 {
+    margin: 10px 0 5px;
+    font-size: 2em;
+    color: #000000c9;
+}
+
+.card .meta {
+    font-size: 1em;
+    color: #555;
+    margin-bottom: 5px;
+}
+
+.card .review {
+    font-size: 1.2em;
+    margin: 5px 0;
+}
+
+.card .rating {
+    font-size: 1.1em;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.card a {
+    display: inline-block;
+    margin-top: 10px;
+    text-decoration: none;
+    background-color: #ffb347;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 10px;
+    font-size: 1.2em;
+}
+
+.fav-btn {
+    margin-top: 8px;
+    padding: 6px 10px;
+    border: none;
+    border-radius: 8px;
+    background-color: #ffb347;
+    color: white;
+    cursor: pointer;
+    font-family: 'Quicksand', sans-serif;
+    font-size: 1em;
+}
+
+.fav-btn.saved {
+    background-color: #66af87;
+}
+
+#noteInput {
+    width: 80%;
+    max-width: 500px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-family: 'Quicksand', sans-serif;
+    font-size: 1em;
+    margin-bottom: 10px;
+}
+
+.note-btn {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 8px;
+    background-color: #66af87;
+    color: white;
+    cursor: pointer;
+    font-family: 'Quicksand', sans-serif;
+    font-size: 1em;
+    margin: 5px;
+}
+
+#clearNotesBtn {
+    background-color: #e74c3c;
+}
+
+#notesList {
+    margin-top: 20px;
+    text-align: left;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#notesList div {
+    background-color: white;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+footer {
+    background-color: #d7b6ecfb;
+    padding: 15px;
+    margin-top: 40px;
+    font-size: 1.2em;
+    color: #555;
+}
